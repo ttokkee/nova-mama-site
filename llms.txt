@@ -8,6 +8,7 @@
 - [Méthodologie](https://www.nova-mama.com/methodologie): Sur quoi s’appuient les réponses de Nova Mama : ANSES, Santé publique France, et une règle simple : toujours le choix le plus prudent.
 - [Comment ça marche](https://www.nova-mama.com/comment-ca-marche): Chat personnalisé, scan de produits, suivi semaine par semaine et rendez-vous : comment fonctionne Nova Mama.
 - [Quelle application pour scanner un aliment quand on est enceinte ?](https://www.nova-mama.com/application/scanner-aliment-enceinte): Nova Mama scanne le code-barres ou la photo d'un aliment et répond pour la grossesse (ok, prudence, à éviter), avec la recommandation officielle en lien. Ce que le scan fait, et ce qu'il ne fait pas.
+- [Quelle application pour noter les tétées, les biberons et les couches de bébé ?](https://www.nova-mama.com/application/noter-tetees-biberons-couches): Après la naissance, Nova Mama note les repas, le sommeil et les couches de bébé en un geste ; son chat répond en tenant compte de l'âge de bébé et de ce qui a été noté. Ce que l'application fait, et ce qu'elle ne fait pas.
 
 ## Puis-je ? (alimentation, activités, soins pendant la grossesse)
 
